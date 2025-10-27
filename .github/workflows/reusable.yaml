@@ -6,6 +6,11 @@ jobs:
   demo:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository }}
+          ref: ${{ github.workflow_ref }}
+          path: .github/gha-wf
       - name: Run local action from wf-repo
-        uses: ./.github/actions/say-hello
+        uses: ./.github/gha-wf/actions/say-hello
 
