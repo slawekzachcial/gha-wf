@@ -1,0 +1,8 @@
+name: "Say Hello"
+description: "Prints a hello message"
+runs:
+  using: "composite"
+  steps:
+    - run: echo "👋 Hello from wf-repo local action!"
+      shell: bash
+

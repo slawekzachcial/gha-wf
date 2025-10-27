@@ -1,0 +1,11 @@
+name: "Reusable workflow demo"
+on:
+  workflow_call:
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run local action from wf-repo
+        uses: ./.github/actions/say-hello
+
